@@ -1,6 +1,6 @@
-**1e2019**
-**593f62**
-**689689**
-**4c3b4d**
-**83e8ba**
+**1e2019** EERIE BLACK
+**593f62** PINEAPPLE
+**689689** DESATURATED CYAN
+**4c3b4d** PURPLE TAUPE
+**83e8ba** PEARL AQUA
 [coolors.co/1e2019-593f62-689689-4c3b4d-83e8ba](http://coolors.co/1e2019-593f62-689689-4c3b4d-83e8ba)
